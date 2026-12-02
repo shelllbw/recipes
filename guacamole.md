@@ -4,4 +4,5 @@
 * lemon
 * salt
 ## Instructions
-* peel avocado
+* peel avocado and put it into bowl
+
